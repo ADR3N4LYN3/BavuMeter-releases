@@ -22,6 +22,7 @@
 - **Boss** : points de vie, temps restant avant sa mort, et alerte avec compte à rebours avant ses attaques chargées.
 - **Malus sur le boss** : ceux qui sont posés avec leur temps restant, et joueur par joueur ceux qu'il reste à poser, avec le héros et la touche.
 - **Bonus sur toi** : pareil, pour les tiens et ceux que tes équipiers peuvent te donner.
+- **Ultimes** : le temps de recharge de chacun de tes héros, et « Prêt » quand tu peux relancer.
 - **Critique en direct** : tes dégâts et tes chances crit., bonus compris, et ce que les malus posés retirent à la défense crit. du boss.
 - **Tout est affiché, tu masques** : un clic sur un malus ou un bonus le cache, et il se réaffiche quand tu veux.
 - **Analyse** : dégâts par héros et par compétence, courbe de DPS, rotation, présence des effets.
@@ -40,6 +41,7 @@ Chaque fenêtre s'ouvre, se place et s'étire comme tu veux. Tu ne gardes que ce
 | **Effets** | Les bonus et malus actifs : toi, le groupe, les ennemis. |
 | **Malus** | Ce qu'il reste à poser sur le boss, et ce qui y est avec le temps restant. |
 | **Bonus** | Tes bonus actifs avec le temps restant, et ceux à relancer. |
+| **Ultimes** | La recharge de l'ultime de tes 4 héros. Pas celle des autres joueurs : le jeu ne la donne pas. |
 | **Boss de guilde** | Palier et score pendant la partie. |
 | **Historique** | Tes anciens combats. |
 
@@ -96,6 +98,7 @@ C'est un outil de joueurs, **non affilié à Netmarble et non approuvé par lui*
 - **Boss**: health, time left before it dies, and a countdown alert before its charged attacks.
 - **Debuffs on the boss**: the ones applied with their time left, and player by player the ones still to apply, with the hero and the key.
 - **Buffs on you**: the same, for your own and those your teammates can give you.
+- **Ultimates**: the cooldown of each of your heroes, and "Ready" when you can use it again.
 - **Live crit**: your crit damage and crit rate, buffs included, and what the applied debuffs take from the boss's crit defense.
 - **Everything is shown, you hide**: click a debuff or a buff to hide it, and bring it back whenever you want.
 - **Analysis**: damage per hero and per skill, DPS curve, rotation, effect uptime.
@@ -114,6 +117,7 @@ Open, place and resize each window as you like. Keep only the ones you need.
 | **Effects** | Active buffs and debuffs: you, the group, the enemies. |
 | **Debuffs** | What is left to apply on the boss, and what is on it with the time left. |
 | **Buffs** | Your active buffs with the time left, and the ones to renew. |
+| **Ultimates** | The ultimate cooldown of your 4 heroes. Not other players': the game does not give it. |
 | **Guild boss** | Stage and score during the run. |
 | **History** | Your past fights. |
 
