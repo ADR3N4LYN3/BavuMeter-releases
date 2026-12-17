@@ -20,7 +20,9 @@
 
 - **Dégâts en direct** : le tien en grand, ton rang, et le classement du groupe avec DPS, critiques et plus gros coup.
 - **Boss** : points de vie, temps restant avant sa mort, et alerte avec compte à rebours avant ses attaques chargées.
-- **Malus à poser** : joueur par joueur, tout ce que l'équipe peut encore mettre sur le boss, avec le héros et la touche. Un malus posé disparaît de la liste, un malus tombé revient. Tu choisis ceux que tu ne veux pas suivre.
+- **Malus sur le boss** : ceux qui sont posés avec leur temps restant, et joueur par joueur ceux qu'il reste à poser, avec le héros et la touche.
+- **Bonus sur toi** : pareil, pour les tiens et ceux que tes équipiers peuvent te donner.
+- **Tout est affiché, tu masques** : un clic sur un malus ou un bonus le cache, et il se réaffiche quand tu veux.
 - **Analyse** : dégâts par héros et par compétence, courbe de DPS, rotation, présence des effets.
 - **Historique** : chaque combat est gardé, se rouvre, et se partage avec ou sans les pseudos.
 
@@ -36,17 +38,17 @@ Chaque fenêtre s'ouvre, se place et s'étire comme tu veux. Tu ne gardes que ce
 | **Rotation** | Tes compétences dans l'ordre, la cadence et les temps morts. |
 | **Effets** | Les bonus et malus actifs : toi, le groupe, les ennemis. |
 | **Malus** | Ce qu'il reste à poser sur le boss, et ce qui y est avec le temps restant. |
-| **Suivi** | Une petite barre avec seulement les effets que tu as choisis. |
+| **Bonus** | Tes bonus actifs avec le temps restant, et ceux à relancer. |
 | **Boss de guilde** | Palier et score pendant la partie. |
 | **Historique** | Tes anciens combats. |
 
-![Effets, rotation, suivi et historique](images/analyse-fr.png)
+![Effets, rotation, bonus et historique](images/analyse-fr.png)
 
-**Avec deux écrans** : la principale et les malus sur le jeu, le reste sur l'autre écran.
+**Avec deux écrans** : la principale, les malus et les bonus sur le jeu, le reste sur l'autre écran.
 
 ### Le mode compact, pour un seul écran
 
-Une seule petite fenêtre réunit l'essentiel : boss, ton total, classement, malus à poser et effets suivis. Tu choisis ce qu'elle montre, et un clic la colle à un coin ou à un bord de l'écran. En sortant du mode compact, tes fenêtres reviennent à leur place.
+Une seule petite fenêtre réunit l'essentiel : boss, ton total, classement, malus à poser et bonus actifs. Tu choisis ce qu'elle montre, et un clic la colle à un coin ou à un bord de l'écran. En sortant du mode compact, tes fenêtres reviennent à leur place.
 
 ![Mode compact, seul puis par-dessus le jeu](images/compact-fr.png)
 
@@ -81,7 +83,9 @@ C'est un outil de joueurs, **non affilié à Netmarble et non approuvé par lui*
 
 - **Live damage**: yours in large, your rank, and the group ranking with DPS, crits and biggest hit.
 - **Boss**: health, time left before it dies, and a countdown alert before its charged attacks.
-- **Debuffs to apply**: player by player, everything the team can still put on the boss, with the hero and the key. An applied debuff leaves the list, a dropped one comes back. You choose which ones to ignore.
+- **Debuffs on the boss**: the ones applied with their time left, and player by player the ones still to apply, with the hero and the key.
+- **Buffs on you**: the same, for your own and those your teammates can give you.
+- **Everything is shown, you hide**: click a debuff or a buff to hide it, and bring it back whenever you want.
 - **Analysis**: damage per hero and per skill, DPS curve, rotation, effect uptime.
 - **History**: every fight is kept, can be reopened, and shared with or without player names.
 
@@ -97,17 +101,17 @@ Open, place and resize each window as you like. Keep only the ones you need.
 | **Rotation** | Your skills in order, your pace and your idle time. |
 | **Effects** | Active buffs and debuffs: you, the group, the enemies. |
 | **Debuffs** | What is left to apply on the boss, and what is on it with the time left. |
-| **Watch bar** | A small bar with only the effects you picked. |
+| **Buffs** | Your active buffs with the time left, and the ones to renew. |
 | **Guild boss** | Stage and score during the run. |
 | **History** | Your past fights. |
 
-![Effects, rotation, watch bar and history](images/analyse-en.png)
+![Effects, rotation, buffs and history](images/analyse-en.png)
 
-**With two screens**: main window and debuffs over the game, everything else on the other screen.
+**With two screens**: main window, debuffs and buffs over the game, everything else on the other screen.
 
 ### Compact mode, for a single screen
 
-One small window holds the essentials: boss, your total, ranking, debuffs to apply and watched effects. You choose what it shows, and one click sticks it to a corner or an edge of the screen. When you leave compact mode, your windows go back to their places.
+One small window holds the essentials: boss, your total, ranking, debuffs to apply and active buffs. You choose what it shows, and one click sticks it to a corner or an edge of the screen. When you leave compact mode, your windows go back to their places.
 
 ![Compact mode, alone and over the game](images/compact-en.png)
 
