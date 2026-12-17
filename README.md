@@ -67,7 +67,7 @@ Taille du texte (pour tout, ou fenêtre par fenêtre), opacité, pseudos cachés
 2. S'il manque [Npcap](https://npcap.com), le pilote gratuit qui permet de lire le trafic, l'installeur t'ouvre sa page.
 3. Mets le jeu en **fenêtré** ou **sans bordure**.
 
-Ensuite, BavuMeter propose lui-même les nouvelles versions, si tu l'acceptes.
+Ensuite, BavuMeter regarde à chaque ouverture s'il y a une nouvelle version, et te la propose : un clic l'installe. Ça s'éteint dans les réglages.
 
 ### Aider à fiabiliser les chiffres
 
@@ -141,7 +141,7 @@ Text size (for everything or per window), opacity, hidden player names, exact nu
 2. If [Npcap](https://npcap.com) is missing, the free driver that reads network traffic, the installer opens its page.
 3. Run the game **windowed** or **borderless**.
 
-After that, BavuMeter offers new versions by itself, if you agree.
+After that, BavuMeter looks for a new version each time it opens and offers it: one click installs it. You can turn this off in the settings.
 
 ### Help make the numbers reliable
 
