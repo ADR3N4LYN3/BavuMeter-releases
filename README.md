@@ -22,6 +22,7 @@
 - **Boss** : points de vie, temps restant avant sa mort, et alerte avec compte à rebours avant ses attaques chargées.
 - **Malus sur le boss** : ceux qui sont posés avec leur temps restant, et joueur par joueur ceux qu'il reste à poser, avec le héros et la touche.
 - **Bonus sur toi** : pareil, pour les tiens et ceux que tes équipiers peuvent te donner.
+- **Critique en direct** : tes dégâts et tes chances crit., bonus compris, et ce que les malus posés retirent à la défense crit. du boss.
 - **Tout est affiché, tu masques** : un clic sur un malus ou un bonus le cache, et il se réaffiche quand tu veux.
 - **Analyse** : dégâts par héros et par compétence, courbe de DPS, rotation, présence des effets.
 - **Historique** : chaque combat est gardé, se rouvre, et se partage avec ou sans les pseudos.
@@ -95,6 +96,7 @@ C'est un outil de joueurs, **non affilié à Netmarble et non approuvé par lui*
 - **Boss**: health, time left before it dies, and a countdown alert before its charged attacks.
 - **Debuffs on the boss**: the ones applied with their time left, and player by player the ones still to apply, with the hero and the key.
 - **Buffs on you**: the same, for your own and those your teammates can give you.
+- **Live crit**: your crit damage and crit rate, buffs included, and what the applied debuffs take from the boss's crit defense.
 - **Everything is shown, you hide**: click a debuff or a buff to hide it, and bring it back whenever you want.
 - **Analysis**: damage per hero and per skill, DPS curve, rotation, effect uptime.
 - **History**: every fight is kept, can be reopened, and shared with or without player names.
