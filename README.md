@@ -68,6 +68,16 @@ Taille du texte (pour tout, ou fenêtre par fenêtre), opacité, pseudos cachés
 
 Ensuite, BavuMeter propose lui-même les nouvelles versions, si tu l'acceptes.
 
+### Aider à fiabiliser les chiffres
+
+Dans **Réglages**, section « Aider à fiabiliser », allume **Enregistrer mes runs**. « REC » s'affiche tant que ça enregistre.
+
+1. Allume-le, puis **relance le jeu** : tes héros et leur potentiel ne sont envoyés qu'à la connexion.
+2. Joue normalement.
+3. Après tes runs, éteins-le, clique sur **Ouvrir le dossier** et donne le fichier `.bavurun`.
+
+Le fichier contient les coups, les effets et les équipes, avec l'heure. Il ne contient **ni pseudo, ni compte, ni connexion**, et BavuMeter ne l'envoie nulle part. Compte environ 2 Mo par heure. Ne donne jamais à personne une capture réseau (`.pcap`) : elle contient ta connexion au jeu.
+
 ### À savoir
 
 BavuMeter écoute le trafic du jeu sur ton PC. Il n'envoie rien au jeu et ne touche ni à ses fichiers, ni à sa mémoire. Tes combats restent chez toi.
@@ -130,6 +140,16 @@ Text size (for everything or per window), opacity, hidden player names, exact nu
 3. Run the game **windowed** or **borderless**.
 
 After that, BavuMeter offers new versions by itself, if you agree.
+
+### Help make the numbers reliable
+
+In **Settings**, under "Help improve it", turn on **Record my runs**. "REC" stays visible while it records.
+
+1. Turn it on, then **restart the game**: your heroes and their potential are only sent when you log in.
+2. Play as usual.
+3. After your runs, turn it off, click **Open the folder** and hand over the `.bavurun` file.
+
+The file holds hits, effects and teams, with the time. It holds **no player name, no account, no login**, and BavuMeter sends it nowhere. Expect about 2 MB per hour. Never give anyone a network capture (`.pcap`): it contains your game login.
 
 ### Good to know
 
