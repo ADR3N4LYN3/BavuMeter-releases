@@ -20,7 +20,7 @@
 
 - **Dégâts en direct** : le tien en grand, ton rang, et le classement du groupe avec DPS, critiques et plus gros coup.
 - **Boss** : points de vie, temps restant avant sa mort, et alerte avec compte à rebours avant ses attaques chargées.
-- **Malus à poser** : tout ce que ton équipe peut mettre sur le boss. Un malus posé disparaît de la liste, un malus tombé revient, avec le héros et le joueur qui doivent le remettre. Tu choisis ceux que tu ne veux pas suivre.
+- **Malus à poser** : joueur par joueur, tout ce que l'équipe peut encore mettre sur le boss, avec le héros et la touche. Un malus posé disparaît de la liste, un malus tombé revient. Tu choisis ceux que tu ne veux pas suivre.
 - **Analyse** : dégâts par héros et par compétence, courbe de DPS, rotation, présence des effets.
 - **Historique** : chaque combat est gardé, se rouvre, et se partage avec ou sans les pseudos.
 
@@ -43,7 +43,14 @@ Chaque fenêtre s'ouvre, se place et s'étire comme tu veux. Tu ne gardes que ce
 ![Effets, rotation, suivi et historique](images/analyse-fr.png)
 
 **Avec deux écrans** : la principale et les malus sur le jeu, le reste sur l'autre écran.
-**Avec un seul écran** : la principale dans un coin, les malus ou le suivi à côté, et le reste après le combat.
+
+### Le mode compact, pour un seul écran
+
+Une seule petite fenêtre réunit l'essentiel : boss, ton total, classement, malus à poser et effets suivis. Tu choisis ce qu'elle montre, et un clic la colle à un coin ou à un bord de l'écran. En sortant du mode compact, tes fenêtres reviennent à leur place.
+
+![Mode compact, seul puis par-dessus le jeu](images/compact-fr.png)
+
+### En jeu
 
 **Ctrl + Maj + M** verrouille l'affichage : les clics passent au travers, vers le jeu. Le cadenas le déverrouille.
 
@@ -74,7 +81,7 @@ C'est un outil de joueurs, **non affilié à Netmarble et non approuvé par lui*
 
 - **Live damage**: yours in large, your rank, and the group ranking with DPS, crits and biggest hit.
 - **Boss**: health, time left before it dies, and a countdown alert before its charged attacks.
-- **Debuffs to apply**: everything your team can put on the boss. An applied debuff leaves the list, a dropped one comes back, with the hero and player who should renew it. You choose which ones to ignore.
+- **Debuffs to apply**: player by player, everything the team can still put on the boss, with the hero and the key. An applied debuff leaves the list, a dropped one comes back. You choose which ones to ignore.
 - **Analysis**: damage per hero and per skill, DPS curve, rotation, effect uptime.
 - **History**: every fight is kept, can be reopened, and shared with or without player names.
 
@@ -97,7 +104,14 @@ Open, place and resize each window as you like. Keep only the ones you need.
 ![Effects, rotation, watch bar and history](images/analyse-en.png)
 
 **With two screens**: main window and debuffs over the game, everything else on the other screen.
-**With one screen**: main window in a corner, debuffs or watch bar next to it, the rest after the fight.
+
+### Compact mode, for a single screen
+
+One small window holds the essentials: boss, your total, ranking, debuffs to apply and watched effects. You choose what it shows, and one click sticks it to a corner or an edge of the screen. When you leave compact mode, your windows go back to their places.
+
+![Compact mode, alone and over the game](images/compact-en.png)
+
+### In game
 
 **Ctrl + Shift + M** locks the display: clicks go through it, to the game. The padlock unlocks it.
 
